@@ -1,0 +1,46 @@
+/* Layout specific styles */
+.sidebar-transition {
+  transition: transform 0.3s ease-in-out;
+}
+
+/* Ensure proper z-index stacking */
+.sidebar-overlay {
+  z-index: 40;
+}
+
+.sidebar {
+  z-index: 50;
+}
+
+.main-header {
+  z-index: 30;
+}
+
+/* Mobile responsive adjustments */
+@media (max-width: 1024px) {
+  .sidebar {
+    position: fixed;
+    inset: 0 0 0 0;
+    width: 16rem;
+  }
+}
+
+/* Smooth transitions for sidebar */
+.sidebar-enter {
+  transform: translateX(-100%);
+}
+
+.sidebar-enter-active {
+  transform: translateX(0);
+  transition: transform 300ms ease-in-out;
+}
+
+.sidebar-exit {
+  transform: translateX(0);
+}
+
+.sidebar-exit-active {
+  transform: translateX(-100%);
+  transition: transform 300ms ease-in-out;
+}
+
